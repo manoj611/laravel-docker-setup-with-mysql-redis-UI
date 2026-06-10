@@ -123,9 +123,9 @@ REDIS_PORT=6379
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/your-username/laravel-docker-boilerplate.git
+git clone https://github.com/manoj611/laravel-docker-setup-with-mysql-redis-UI.git
 
-cd laravel-docker-boilerplate
+cd laravel-docker-setup-with-mysql-redis-UI
 ```
 
 ### 2. Copy Environment File
